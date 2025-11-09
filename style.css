@@ -1,0 +1,173 @@
+/* Styling Umum */
+body {
+  font-family: serif;
+}
+
+.navbar {
+  background-color: #f3e9dd;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+  color: #4b847d;
+  font-size: 1.5rem;
+}
+
+.Sapaan {
+  color: #3b6762;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.Sub-Sapaan {
+  color: #4b847d;
+  font-size: 1.1rem;
+}
+
+/* Button Styling */
+.btn-success {
+  background-color: #4b847d;
+  border-color: #4b847d;
+  color: white !important;
+  transition: all 0.3s ease;
+}
+
+.btn-success:hover {
+  background-color: #3d6a59;
+  border-color: #3d6a59;
+  color: white !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(75, 132, 125, 0.2);
+}
+
+.btn:focus,
+.btn:active {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Section Styling */
+#welcome {
+  background-color: #f0f0f0;
+  padding-top: 100px !important;
+}
+
+#product {
+  background-color: #4b847d;
+  padding: 60px 0;
+}
+
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-20px);
+  box-shadow: 0 8px 16px rgba(255, 253, 253, 0.966);
+}
+
+.card-img-top {
+  object-fit: cover;
+}
+
+/* Keranjang Styling */
+#keranjang {
+  background-color: #f0f0f0;
+  padding: 60px 0;
+}
+
+.keranjang-item {
+  background-color: white;
+  border: 2px solid #c8e6c9 !important;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.keranjang-item:hover {
+  box-shadow: 0 2px 8px rgba(75, 132, 125, 0.15);
+}
+
+.keranjang-item img {
+  border: 1px solid #ddd;
+}
+
+.keranjang-item p {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.keranjang-item .btn-danger {
+  background-color: #dc3545;
+  border-color: #dc3545;
+}
+
+.keranjang-item .btn-danger:hover {
+  background-color: #c82333;
+  border-color: #bd2130;
+}
+
+.border-light-green {
+  border-color: #c8e6c9 !important;
+}
+
+.border-top.border-light-green {
+  border-top: 2px solid #c8e6c9 !important;
+}
+
+/* Footer Styling */
+footer {
+  background-color: #4b847d;
+  color: white;
+  margin-top: 40px;
+}
+
+footer i {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+footer i:hover {
+  transform: scale(1.2);
+  color: #f3e9dd;
+}
+
+footer p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+/* Utility Classes */
+.semibold {
+  font-weight: 600;
+}
+
+.text-muted {
+  color: #999 !important;
+  font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .Sapaan {
+    font-size: 1.5rem;
+  }
+
+  .Sub-Sapaan {
+    font-size: 1rem;
+  }
+
+  #product {
+    padding: 40px 0;
+  }
+
+  #keranjang {
+    padding: 40px 0;
+  }
+
+  .keranjang-item {
+    margin-bottom: 15px;
+  }
+}
